@@ -1,0 +1,6 @@
+// ASSIGNMENT OPERATORS IN JAVASCRIPT ARE USED TO ASSIGN VALUES TO VARIABLES.
+
+let n = 10;
+n += 5;
+n *= 2;
+console.log(n);
