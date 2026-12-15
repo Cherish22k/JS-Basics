@@ -1,2 +1,4 @@
+// The length property returns the number of elements in an array.
+
 let arr = [10, 20, 30, 40];
 console.log(arr.length);
