@@ -1,0 +1,4 @@
+The join() method combines array elements into a string using the specified separator.
+
+let arr = ["HTML", "CSS", "JavaScript"];
+console.log(arr.join(" - "));
