@@ -1,0 +1,4 @@
+The toString() method converts an array into a comma-separated string.
+
+let arr = [10, 20, 30];
+console.log(arr.toString());
